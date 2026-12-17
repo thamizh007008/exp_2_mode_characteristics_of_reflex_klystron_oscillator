@@ -73,7 +73,8 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Graph
 
-<img width="1170" height="1600" alt="image" src="https://github.com/user-attachments/assets/8ef8fe82-c618-4ccb-9b4f-de41a74ce253" />
+<img width="1222" height="1600" alt="image" src="https://github.com/user-attachments/assets/e4d5f99b-3714-4568-ad4c-1c9a11a56e65" />
+
 
 
 ## Precautions
