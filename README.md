@@ -92,4 +92,5 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Conclusion
 
-*(Write your own.)*
+ hence mode characteristics of a reflex klystron is studied
+ 
